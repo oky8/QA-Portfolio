@@ -1,0 +1,24 @@
+# Test Case - Login Feature
+
+## Test Case 1: Valid Login
+- Test Steps:
+  1. Open login page
+    2. Enter valid username and password
+      3. Click login
+      - Expected Result:
+        User successfully logged in
+
+        ## Test Case 2: Invalid Password
+        - Test Steps:
+          1. Enter valid username
+            2. Enter wrong password
+              3. Click login
+              - Expected Result:
+                Error message displayed
+
+                ## Test Case 3: Empty Field
+                - Test Steps:
+                  1. Leave username & password empty
+                    2. Click login
+                    - Expected Result:
+                      Validation message appears
